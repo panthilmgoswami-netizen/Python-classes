@@ -1,0 +1,8 @@
+#printing the values of different variables
+a=12
+name="Panthil"
+print(a)
+print(name)
+#accepting input from the user
+y=input("Enter your name:")
+print("\nHello", y, " welcome to the world of programing")
